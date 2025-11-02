@@ -1,0 +1,52 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Env files
+.env
+.env.*.local
+.env.local
+
+# Build output
+dist/
+build/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# VSCode
+.vscode/
+
+# NPM package lock
+package-lock.json
+
+# Mac
+.Spotlight-V100
+.Trashes
+
+# Docker
+*.tgz
+
+# Local node envs
+.pnpm-store/
+
+# Editor directories and files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Ignore client node_modules too
+client/node_modules/
+
+# Kubernetes manifests build artifacts
+#infra/k8s/*.local
